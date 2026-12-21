@@ -4,4 +4,4 @@
 - 💞️ I’m looking to collaborate on helping find interesting solutions for computing problems.
 - 📫 How to reach me: send me a message to david.kondrasovas@usherbrooke.ca
 
-- LOOKING NOW FOR INTERNSHIP OPPORTUNITIES FOR AUTUMN2025 (coop-program)
+- LOOKING FOR THE JOB...
